@@ -19,6 +19,11 @@ class LinkedList{
             curr=curr.next;
         }
     }
+    public static Node deleteBegin(Node head){
+        if(head==null || head.next==null) return null;
+        head=head.next;
+        return head;    
+   }        
 }
 class Main {
     public static void main(String[] args) {
@@ -29,6 +34,9 @@ class Main {
         head=LinkedList.insertBegin(head,10);
         head=LinkedList.insertBegin(head,5);
         LinkedList.printList(head);
+        System.out.println();
+        head=LinkedList.deleteBegin(head);
+        LinkedList.printList(head);    
     }
 }
 
