@@ -21,6 +21,8 @@ class MyStack{
         size++;
     }
     int peek(){
+        if(head==null)
+            return -1;
         return head.data;
     }
     boolean isEmpty(){
